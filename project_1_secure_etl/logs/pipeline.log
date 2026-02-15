@@ -1,0 +1,25 @@
+2026-02-15 19:42:22,269 INFO Pipeline started
+2026-02-15 19:42:22,269 INFO Extracting data from Excel file
+2026-02-15 19:44:03,887 INFO Pipeline started
+2026-02-15 19:44:03,888 INFO Extracting data from Excel file
+2026-02-15 19:44:03,908 INFO Records extracted: 4
+2026-02-15 19:44:03,908 INFO Starting transformation
+2026-02-15 19:44:03,912 INFO Applying DPDPA masking on name column
+2026-02-15 19:44:03,912 INFO Transformation completed
+2026-02-15 19:44:03,912 INFO Loading data into Sqlite database
+2026-02-15 19:46:04,068 INFO Pipeline started
+2026-02-15 19:46:04,068 INFO Extracting data from Excel file
+2026-02-15 19:46:04,068 INFO Records extracted: 4
+2026-02-15 19:46:04,068 INFO Starting transformation
+2026-02-15 19:46:04,068 INFO Applying DPDPA masking on name column
+2026-02-15 19:46:04,068 INFO Transformation completed
+2026-02-15 19:46:04,068 INFO Loading data into Sqlite database
+2026-02-15 19:47:50,505 INFO Pipeline started
+2026-02-15 19:47:50,505 INFO Extracting data from Excel file
+2026-02-15 19:47:50,505 INFO Records extracted: 4
+2026-02-15 19:47:50,505 INFO Starting transformation
+2026-02-15 19:47:50,505 INFO Applying DPDPA masking on name column
+2026-02-15 19:47:50,505 INFO Transformation completed
+2026-02-15 19:47:50,505 INFO Loading data into Sqlite database
+2026-02-15 19:47:50,636 INFO Load completed successfully
+2026-02-15 19:47:50,637 INFO Pipeline finished successfully
